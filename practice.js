@@ -244,3 +244,64 @@
 // }else {
 //     console.log("Invalid username or password");
 // }
+
+
+
+// Q6. Check whether all numbers are positive
+let arr = [5, 8, 10, 3, -2];
+let Guess = false
+for(let i = 0; i<arr.length; i++){
+    if(arr[i] == -Infinity){
+        Guess =true
+        break;
+    }
+}
+console.log(Guess)
+
+// Q7. Find the first even number
+let arr = [5, 9, 11, 14, 18];
+for(let i = 0;  i < arr.length; i++){
+    if(arr[i]%2==0){
+        FirstEven= arr[i];
+        break;
+    }
+}
+console.log(FirstEven);
+
+// Q8. Find the index of the largest number
+let arr = [5, 18, 12, 30, 25];
+let largest = 5;
+let index ;
+for(let i = 0; i<arr.length; i++){
+    if(arr[i]>largest){
+        largest = arr[i];
+        index = i
+    }
+}
+console.log(index);
+
+// Q9. Count numbers divisible by 5
+let arr = [10, 7, 15, 22, 25, 18];
+let count = 0;
+for(let i = 0; i<arr.length; i++){
+    if(arr[i]%5==0){
+        count++;
+    }
+}
+console.log(count)
+
+
+// Q10.Find both the largest and smallest numbers in one loop.
+let arr = [12, 8, 25, 3, 18, 10];
+let largest = arr[0];
+let smallest = arr[0];
+for(let i = 0; i<arr.length; i++){
+    if(arr[i]>largest){
+        largest= arr[i];
+    }
+    else if (arr[i]<smallest){
+        smallest=arr[i];
+    }
+}
+console.log("Largest : " +largest)
+console.log("Smallest : " +smallest);
