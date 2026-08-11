@@ -202,30 +202,61 @@
 
 
 // Q12 — Find the second largest AND second smallest in ONE loop. 
-let arr = [12, 5, 8, 3, 15, 6];
-let largest = - Infinity;
-let secondLargest = - Infinity;
-let smallest = Infinity;
-let SecondSmallest = Infinity;
-for(let i = 0; i < arr.length; i++){
-    if(arr[i]<smallest || (arr[i]<secondSmallest && arr[i]>smallest)){
-        secondSmallest = smallest;
-        smallest= arr[i];
-        // console.log(smallest)
-        secondSmallest = arr[i];
-        // console.log(smallest)
-        // secondLargest = largest;
-        // largest = arr[i]
-        // console.log(largest)
+// let arr = [12, 5, 8, 3, 15, 6];
+// let largest = - Infinity;
+// let secondLargest = - Infinity;
+// let smallest = Infinity;
+// let SecondSmallest = Infinity;
+// for(let i = 0; i < arr.length; i++){
+//     if(arr[i]<smallest){
+//         secondSmallest = smallest;
+//         smallest= arr[i];
+//     }
+//     else if(arr[i]<secondSmallest && arr[i]>smallest){
+//         secondSmallest = arr[i]
+//     }
+//     if(arr[i]>largest ){
+//         secondLargest = largest;
+//         largest = arr[i];
+//     }
+//     else if(arr[i]>secondLargest && arr[i]<largest){
+//         secondLargest = arr[i]
+//     }
 
-    }
-    else if(arr[i]>largest || (arr[i]>secondLargest && arr[i]<largest) ){
-        secondLargest = largest;
-        largest = arr[i];
-        secondLargest = arr[i]
-    }
+// }
+// console.log(largest);
+// console.log(secondLargest);
+// console.log(smallest);
+// console.log(secondSmallest);
 
+
+// Q13 — Find the frequency of a given number. 
+// let arr = [2, 5, 2, 8, 2, 10, 5];
+// let target = 2;
+// let count = 0;
+// for(let i = 0; i<arr.length; i++){
+//     if(arr[i]===target){
+//         count+=1;
+//     }
+// }
+// console.log(count)
+
+// Q14 — Find the frequency of EVERY element. 
+let arr = [2, 5, 2, 8, 2, 5];
+let arr2 =[]
+let count = 0;
+for(let i = 0; i<arr.length; i++){
+    if(arr[i] != arr[i]+1){
+        arr2.push(arr[i]);
+    }
+//     let target = arr[i];
+//     for(let j = 0; j<arr.length; j++){
+//         if(arr[j] == target){
+//             count+=1;
+//         }
+//     }
+//     break;
+// };
+// console.log(count)
 }
-console.log(secondLargest);
-console.log(secondSmallest)
-
+console.log(arr2)
