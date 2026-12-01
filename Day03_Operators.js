@@ -36,8 +36,15 @@ console.log(x > 10);
 // What is the final value?
 
 let marks= 50;
-let finalVal = marks + 10 - 5 *8 / 5
-console.log(finalVal)
+
+marks += 10;
+marks -= 5;
+marks *= 2;
+marks /= 5;
+
+console.log(marks);
+// let finalVal = marks + 10 - 5 *2 / 5
+// console.log(finalVal)
 
 // output : 52 
 
@@ -51,17 +58,17 @@ console.log(finalVal)
 // - Display both results.
 // Also print the data type of your total and percentage.
 
-let maths = prompt("Enter maths marks");
-let science = prompt("Enter science marks");
-let history = prompt("Enter history marks");
-let hindi = prompt("Enter hindi marks");
-let english = prompt("Enter english marks");
-let total = Number(maths) + Number(science) + Number(history) + Number(hindi) + Number(english);
-let percentage = total/500 * 100;
-console.log("Total marks : ", total);
-console.log("Percentage : ", percentage);
-console.log(typeof total);
-console.log(typeof percentage);
+// let maths = prompt("Enter maths marks");
+// let science = prompt("Enter science marks");
+// let history = prompt("Enter history marks");
+// let hindi = prompt("Enter hindi marks");
+// let english = prompt("Enter english marks");
+// let total = Number(maths) + Number(science) + Number(history) + Number(hindi) + Number(english);
+// let percentage = total/500 * 100;
+// console.log("Total marks : ", total);
+// console.log("Percentage : ", percentage);
+// console.log(typeof total);
+// console.log(typeof percentage);
 
 // 5. Interview questions
 // Try answering in your own words:
