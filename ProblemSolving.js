@@ -5,6 +5,7 @@
 // }
 // console.log("Total : " + sum)
 
+
 // let arr = [8, 3, 12, 5, 10];
 // let largest = arr[0];
 // for(let num of arr){
@@ -242,21 +243,27 @@
 // console.log(count)
 
 // Q14 — Find the frequency of EVERY element. 
-let arr = [2, 5, 2, 8, 2, 5];
-let arr2 =[]
-let count = 0;
-for(let i = 0; i<arr.length; i++){
-    if(arr[i] != arr[i]+1){
-        arr2.push(arr[i]);
-    }
+// let arr = [2, 5, 2, 8, 2, 5];
+// let arr2 =[]
+// let count = 0;
+// for(let i = 0; i<arr.length; i++){
 //     let target = arr[i];
+//     let count = 0;
+
 //     for(let j = 0; j<arr.length; j++){
 //         if(arr[j] == target){
 //             count+=1;
 //         }
 //     }
-//     break;
+//     console.log(target, "-", count)
 // };
-// console.log(count)
+
+
+// Q15 — Find the first duplicate 
+let arr = [4, 7, 2, 7, 9, 2, 5];
+let target = arr[0];
+for(let i = 1; i<arr.length; i++){
+    if(target == arr[i]){
+        
+    }
 }
-console.log(arr2)

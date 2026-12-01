@@ -54,11 +54,11 @@ let marks = 75;
 marks = marks+10;
 console.log("Result : ", marks);
 
-// let a = 10
-// let b = 20
-// let c = 30
-// let sum = a+b+c
-// console.log("Average: ", sum/3);
+let a = 10
+let b = 20
+let c = 30
+let sum = a+b+c
+console.log("Average: ", sum/3);
 
 // Level 3 – Logic building
 // 9. Swap two variables' values using a third temporary variable.
@@ -72,6 +72,8 @@ console.log(a);
 console.log(b);
 
 // 10. Predict the output before running:
+// Output : 50
+//          30
 let x = 10;
 let y = x;
 
@@ -80,4 +82,38 @@ y = y + 20;
 
 console.log(x);
 console.log(y);
-// because y is previously declared that is x which euals to 10. after that x is 50 and y holds the previouslydeclared value .
+// because y is previously declared that is x which euals to 10. after that x is 50 and y holds the previouslydeclared value .\
+
+
+// Answer these three interview questions:
+// - What is the difference between let and const?
+// let used when we need to reassign values when we used const we cannot able to change the values.
+
+
+// - What happens if you reassign a const variable?
+// it gives the error 
+
+
+// - Why did we use a third variable in swapping?
+// to store the previous variable value which helps in swapping.
+
+
+let p = 100;
+let q = 200;
+
+// Swap p and q without using a third variable.
+p = q;
+q = 100;
+
+console.log(p); // Expected: 200
+console.log(q); // Expected: 100
+
+let x = 5;
+let y = 10;
+let z = 15;
+
+[x, y, z] = [z, x, y];
+
+console.log(x);
+console.log(y);
+console.log(z);
