@@ -32,14 +32,14 @@ for(let i = 1; i<=10; i++){
 
 // Exercise 2: Factorial program
 // Factorial means multiplying a positive integer by every positive integer below it, down to 1.
-// let num1 = 5
-let Factorial = 1;
+let num1 = 5
+let factorial = 1;
 
 for(let i = 1; i<=5; i++){
-    Factorial = Factorial*i;
+    factorial = factorial*i;
     // console.log(Factorial)
 }
-console.log("Factorial : ", Factorial)
+console.log("Factorial : ", factorial)
 
 
 
@@ -82,17 +82,19 @@ console.log(sum)
 // Problem 4: Count the digits of a number
 // Example: 5832 → 4 digits.
 // Hint: Think about repeatedly dividing by 10.
-let num2 = 5832;
+let num2 = 0;
 let digit_count = 0;
-if(num2===0){
-    console.log(1);
-}
-while(num2>0){
-    num2 = Math.floor(num2/10);
-    digit_count++
-}
-console.log(digit_count)
 
+if (num2 === 0) {
+    digit_count = 1;
+} else {
+    while (num2 > 0) {
+        num2 = Math.floor(num2 / 10);
+        digit_count++;
+    }
+}
+
+console.log(digit_count);
 
 
 // Problem 5: Reverse a number
@@ -151,3 +153,65 @@ else{
 
 // 6. What is the initial value of the factorial variable, and why?
 // it should be 1 because if we initialize it with 0 then every multiplication becomes 0. 
+
+
+// Task 2: Make factorial dynamic
+// Instead of hardcoding 5, use:
+// let num = 6;
+// Expected output: 720.
+// Also test 0.
+let num5 = 0
+let factorial1 = 1;
+
+for(let i = 1; i<=num5; i++){
+    factorial1 = factorial1*i;
+    // console.log(Factorial)
+}
+console.log("Factorial : ", factorial1)
+
+
+
+// Task 3: Practise while and do...while
+// Write two separate programs:
+// - Print numbers from 1 to 10 using while.
+// - Print numbers from 1 to 10 using do...while.
+let num6 = 1;
+while(num6<=10){
+    console.log(num6);
+    num6++;
+}
+
+let i = 1;
+
+do {
+    console.log(i);
+    i++;
+} while (i <= 10);
+
+
+
+// Task 4: New logic challenge
+// Find the sum of all even digits in a number.
+// Example:
+// let num = 123456;
+// Expected output:  2+4+6=12
+// Hints:
+// - Extract the last digit using % 10.
+// - Check whether the digit is even.
+// - Add only even digits to sum.
+// - Remove the last digit using Math.floor().
+
+let number = 123456;
+let sum1 = 0;
+while(number > 0){
+    let digit = number % 10
+    if(digit % 2 ==0){
+        sum1 = sum1 + digit
+    }
+    number = Math.floor(number/10)
+}
+console.log("Sum of even digits :", sum1)
+
+
+
+
