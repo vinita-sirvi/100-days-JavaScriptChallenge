@@ -103,3 +103,82 @@ console.log(sumEvenDigits(12345678))
 // - Multiplication
 // - Division
 // Use two input numbers and handle division by zero.
+function add(a, b){
+    return a+b
+}
+function subtract(a, b){
+     return a- b
+}
+function multiplicate(a, b){
+    return a * b
+}
+function divide(a,b){
+    if(b === 0){
+        return "Cannot divide by 0"
+    }
+    return a/b;
+}
+let a = 50
+let b = 24
+console.log("Addition :", add(a,b))
+console.log("Subtraction :", subtract(a,b))
+console.log("Multiplication :", multiplicate(a,b))
+console.log("Division :", divide(a,b));
+
+
+// Exercise 6 — New problem-solving challenge
+// Create a function that counts the number of digits in a given number.
+// Example:
+// countDigits(5832);
+// Expected output: 4
+// Additional tests:
+// - countDigits(7) → 1
+// - countDigits(0) → 1
+// Try solving this using your Day 5 loop logic.
+function countDigits(num){
+    let count = 0;
+    if(num == 0){
+        return 1
+    }
+    else{
+        while(num > 0){
+            num = Math.floor(num/10);
+            count ++;
+        }
+    }
+    return count
+}
+console.log("Counts :", countDigits(0))
+
+
+
+// 12. Interview questions
+// Try answering these in your own words:
+// 1. What is a function in JavaScript?
+// function is basically a reusable block of code which perform particular TaskController. 
+
+// 2. What is the difference between parameters and arguments?
+// parameters have variables which receives input and arguments passed actual values . 
+
+// 3. What is the difference between return and console.log()?
+// return basically returns the value to the place where function is callled console.log print the value in console. 
+
+// 4. Can a function return more than one value directly?
+
+
+// 5. What happens when a function has no return statement?
+// then it cant able to return the value to the place of function callles. 
+
+// 6. What is the difference between a function declaration and a function expression?
+// function declaration directly declare the function with its name ...example : function add(num1, num2) {
+//     return num1 + num2;}
+// console.log(add(5, 6)); , where function expression uses const variable...Even_odd..example : const add = function(num1, num2) {
+//     return num1 + num2;};
+// console.log(add(6,5));
+
+// 7. What is an arrow function?
+// it is also a type of function which uses arrow => to declare the function ..example:
+// const add = (num1, num2) => {
+//     return num1 + num2;
+// };
+// console.log(add(6, 5));
