@@ -24,8 +24,11 @@ function larger_num(a, b){
     if(a>b){
         return a
     }
-    else{
+    else if(b>a){
         return b 
+    }
+    else{
+        return "Both have equal values"
     }
 }
 function area(l ,b){
@@ -119,7 +122,7 @@ function divide(a,b){
     return a/b;
 }
 let a = 50
-let b = 24
+let b = 0
 console.log("Addition :", add(a,b))
 console.log("Subtraction :", subtract(a,b))
 console.log("Multiplication :", multiplicate(a,b))
@@ -164,10 +167,10 @@ console.log("Counts :", countDigits(0))
 // return basically returns the value to the place where function is callled console.log print the value in console. 
 
 // 4. Can a function return more than one value directly?
-
+// JavaScript functions return one value. However, that value can be an array or object containing multiple values. 
 
 // 5. What happens when a function has no return statement?
-// then it cant able to return the value to the place of function callles. 
+// when a function has no return statement it return the undefined  
 
 // 6. What is the difference between a function declaration and a function expression?
 // function declaration directly declare the function with its name ...example : function add(num1, num2) {
@@ -182,3 +185,32 @@ console.log("Counts :", countDigits(0))
 //     return num1 + num2;
 // };
 // console.log(add(6, 5));
+
+
+
+
+
+// One additional logic challenge
+// This is a new function-based problem.
+// Find the largest digit in a number.
+// Example:
+// largestDigit(5832);
+// Expected output: 8
+// Hints:
+// 1. Extract the last digit using % 10.
+// 2. Store the largest digit found so far.
+// 3. Compare the extracted digit with the stored largest digit.
+// 4. Remove the last digit using Math.floor().
+// 5. Repeat until the number becomes zero.
+function largestDigit(num){
+    let largest = 0
+    while(num>0){
+        let digit = num % 10
+        if(digit > largest){
+            largest = digit
+        }
+        num = Math.floor(num /10)
+    }
+    return largest
+}
+console.log(largestDigit(5823))
