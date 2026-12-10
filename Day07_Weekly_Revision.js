@@ -442,11 +442,98 @@ console.log("Second largest : ", second_largest1)
 // - How will you check whether the current element already exists in uniqueArr?
 // - Which loop can check each element of uniqueArr?
 // - Add the current element only if it hasn't appeared before.
+// let arr1 = [1,2,2,3,4,4,5]
+// for(let i = 0; i<arr1.length; i++){
+//     let uniqueArr = [];
+//     if(arr1[i]!=uniqueArr[i]){
+//         uniqueArr = uniqueArr[arr1[i]]
+//     }
+// }
+// console.log(uniqueArr)
+
+
 let arr1 = [1,2,2,3,4,4,5]
-let uniqueArr = [];
-for(let i = 0; i<arr1.length; i++){
-    if(arr1[i]!=uniqueArr[i]){
-        uniqueArr = uniqueArr[arr1[i]]
+let uniqueArr = []
+for (let i = 0; i < arr1.length; i++) {
+    let current = arr1[i];
+    let found = false;
+    for(let j =0; j<uniqueArr.length; j++){
+        if(uniqueArr[j] === current){
+            found = true;
+            break;
+        }
+    }
+    if(found === false){
+        uniqueArr.push(current)
     }
 }
 console.log(uniqueArr)
+
+
+
+// Problem 14 — Find the frequency of each element
+// Given:
+// let arr = [2, 5, 2, 8, 2, 5];
+// Expected output:
+// 2 occurs 3 times
+// 5 occurs 2 times
+// 8 occurs 1 time
+// Rules:
+// - Use loops.
+// - Don't use Map or objects for counting yet.
+// - Try to avoid printing the same number's frequency multiple times.
+
+let arr2 = [2, 5, 2, 8, 2, 5];
+
+for (let i = 0; i < arr2.length; i++) {
+    let current = arr2[i]
+    let count = 0
+    let found = false
+    for(let j = 0; j< i; j++) {
+        if(current === arr2[j]){
+            found = true;
+            break
+        }
+    }
+    if(found === false){
+        for(let j = 0; j< arr2.length; j++){
+            if(current === arr2[j]){
+                count++
+            }
+        }
+        console.log(arr2[i], "appears", count, "times");
+    }
+}
+
+
+
+// Problem 15: Find the missing number
+// Let's move to a new problem.
+// Given an array containing numbers from 1 to 6, one number is missing.
+// let arr = [1, 2, 3, 5, 6];
+// Expected output:
+// Missing number: 4
+// Rules:
+// - Use loops.
+// - Don't use sort().
+// - Don't use includes().
+// - Try solving it without creating another array.
+// First, understand the logic
+// The complete sequence should be:
+// 1, 2, 3, 4, 5, 6
+// But the actual array is:
+// 1, 2, 3, 5, 6
+// Your first task: Explain how you would check whether each number from 1 to 6 exists in the given array.
+// Don't write the complete code yet. Let's build the logic step by step.
+let arr4 = [1, 2, 3, 4, 5];
+if (arr4[0] !== 1) {
+    console.log("Missing number:", 1);
+}
+if(arr4[arr4.length -1] !== 6){
+    console.log("Missing number: ", 6)
+}
+for (let i = 0; i < arr4.length - 1; i++) {
+    if (arr4[i] + 1 !== arr4[i + 1]) {
+        console.log("Missing number:", arr4[i] + 1);
+    }
+}
