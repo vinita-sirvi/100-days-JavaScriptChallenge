@@ -28,8 +28,109 @@
 // Uses a for loop from the last index to the first.
 // Adds each character to reverse.
 // Prints the reversed string.
-let str = "MADAM";
+// let str = "JavaScript";
+// let reverse = ""
+// for (let i = str.length - 1; i >= 0; i--) {
+//     reverse +=str[i];
+// }
+// console.log(reverse)
 
-for (let i = str.length - 1; i >= 0; i--) {
-    console.log(str[i]);
+
+// Next challenge — Build a Palindrome Checker
+// Now let's reuse your reversal logic.
+// Given:
+// let str = "madam";
+// Expected output:
+// madam is a palindrome
+// Another test:
+// let str = "hello";
+// Expected output:
+// hello is not a palindrome
+// Your task
+// Complete these steps:
+// Store the original string.
+// Reverse the string using your previous code.
+// Compare the original string with the reversed string.
+// Use if...else to display the result.
+let str1 = "Madam";
+let original_Str = str1
+let reverse1 = ""
+for (let i = str1.length - 1; i >= 0; i--) {
+    reverse1 +=str1[i];
 }
+if(original_Str.toLocaleLowerCase() === reverse1.toLowerCase()){
+    console.log(original_Str , "is a palindrome")
+}
+else{
+    console.log(original_Str ,"is not a palindrome")
+}
+
+
+
+
+// Q1. Reverse a string
+// let str = "JavaScript";
+// Expected output:
+// tpircSavaJ
+let str = "JavaScript";
+let reverse = ""
+for (let i = str.length - 1; i >= 0; i--) {
+    reverse +=str[i];
+}
+console.log(reverse) 
+
+
+
+// Q2. Count vowels in a string
+// let str = "javascript";
+// Expected output:
+// 3
+// Hint: vowels are a, e, i, o, u.
+let str2 = "javascript"
+let vowels = ["a", "e", "i", "o", "u"]
+let count = 0;
+for(let i =0; i<=str2.length-1; i++){
+    for(let j = 0; j<=vowels.length-1; j++){
+        if(vowels[j] === str2[i]){
+            count++
+        }
+    }
+}
+console.log(count)
+
+
+
+// Q3. Count the number of spaces
+// let str = "I love learning JavaScript";
+// Expected output:
+// 3
+let str3 = "I love learning JavaScript"
+spaceCount = str3.split(" ").length - 1;
+console.log(spaceCount)
+
+
+// Q4. Remove spaces from a string
+// let str = "Java Script";
+// Expected output:
+// JavaScript
+let str4 = "Java Script";
+let result = str4.replaceAll(" ","")
+console.log(result)
+
+
+// 7. Interview check
+// Answer these in your own words:
+// 1. Are JavaScript strings mutable or immutable?
+// they are immutable . 
+
+// 2. What does str.length return?
+// returns the length of the String. 
+
+// 3. What is the difference between toUpperCase() and toLowerCase()?
+// toUpperCase() used to convert strings into uppercase and toLowerCase() used to convert strings into lowercase. 
+
+// 4. Why do we use i >= 0 when reversing a string?
+// to go till the 0th index . 
+
+// 5. Why do we preserve the original string before reversing it?
+// bcz after reversing we need to compare it with original string . 
