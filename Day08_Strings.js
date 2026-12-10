@@ -134,3 +134,58 @@ console.log(result)
 
 // 5. Why do we preserve the original string before reversing it?
 // bcz after reversing we need to compare it with original string . 
+
+
+let str5 = "nurses run";
+let cleaned = str5.toLowerCase().replaceAll(" ", "");
+console.log(cleaned);
+let original_String = cleaned
+let reverse2 = ""
+for (let i = cleaned.length - 1; i >= 0; i--) {
+    reverse2 +=cleaned[i];
+}
+if(original_String === reverse2){
+    console.log(original_String , "is a palindrome")
+}
+else{
+    console.log(original_String ,"is not a palindrome")
+}
+
+
+
+// Final Day 8 logic challenge
+// Let's test whether you can independently apply everything.
+// Problem: Count vowels without using a nested loop.
+// Given:
+// let str = "I Love JavaScript";
+// Expected output:
+// Vowels: 6
+// Rules:
+// - Use a for loop.
+// - Use toLowerCase().
+// - Use if condition.
+// - Don't use a nested loop.
+// - Don't use includes() yet.
+// Hint: Check whether the current character is equal to any of the five vowels using logical OR (||).
+let str6 = "I Love JavaScript";
+str6 = str6.toLowerCase();
+let count1 = 0
+for(let i = 0; i<=str6.length-1; i++){
+    if(str6[i] === "a" || str6[i]=== "e" || str6[i]=== "i" || str6[i] ==="o" || str6[i] ==="u"){
+        count1++
+    }
+}
+console.log(count1)
+
+
+
+// Interview check
+// Answer these three questions:
+// 1. Why did we initialize count1 = 0 instead of count1 = 1?
+// because the starting count is 0 we dont know is there any vowels are there in the String. and sum should be initialize with 0 and multiplication should be initialize with 1. 
+
+// 2. Why did we use || instead of &&?
+// because || check that any one of them condition should be true. 
+
+// 3. What would happen if we removed toLowerCase() and the input was "APPLE"?
+// it is a case sensitive so the match could not found . 
