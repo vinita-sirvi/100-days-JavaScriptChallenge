@@ -166,3 +166,15 @@ console.log(reverse)
 
 // 6. Are JavaScript arrays mutable?
 // yess they are mutable . 
+
+
+
+
+// 1. Why do we initialize alreadychecked and found inside the outer loop?
+// because we have to check the value appeared before or does this value appeared again later . 
+
+// 2. Why do we use break after finding a duplicate?
+// to skip the further execution because that value has alreadychecked. 
+
+// 3. What is the difference between j < i and k = i + 1 in your duplicate-finding solution?
+// k = i + 1 means We start checking from the next index after the current element and j < i check only elements BEFORE the current index i. 
