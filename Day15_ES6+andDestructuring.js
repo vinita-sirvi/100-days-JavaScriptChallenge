@@ -259,3 +259,181 @@
 // Mumbai 
 // 3. What is the value of country?
 // India 
+
+
+
+
+// Now let's test whether you can combine the concepts.
+// let company = {
+//     name: "Google",
+//     employee: {
+//         name: "Rahul",
+//         role: "Software Engineer",
+//         address: {
+//             city: "Bangalore"
+//         }
+//     }
+// };
+// let {
+//     name: companyName,
+//     employee: {
+//         name: employeeName,
+//         address: { city: employeeCity }
+//     }
+// } = company;
+// console.log(companyName);
+// console.log(employeeName);
+// console.log(employeeCity);
+
+// Your turn:
+// 1. What is companyName?
+// Google 
+// 2. What is employeeName?
+// Rahul 
+// 3. What is employeeCity?
+// Bangalore 
+// 4. Why do we use different variable names for company.name and company.employee.name?
+// because employee is the nested object so for that we use company.employee.name 
+
+
+
+
+
+// Next: A small independent coding challenge
+// Refactor this older JavaScript code using object destructuring and modern syntax.
+// let user = {
+//     name: "Vinita",
+//     age: 22,
+//     skills: ["JavaScript", "Python", "SQL"]
+// };
+// let userName = user.name;
+// let userAge = user.age;
+// let userSkills = user.skills;
+// console.log(userName);
+// console.log(userAge);
+// console.log(userSkills);
+
+// Your task: Rewrite the code using object destructuring instead of accessing each property separately.
+
+let user = {
+    name: "Vinita",
+    age: 22,
+    skills: ["JavaScript", "Python", "SQL"]
+};
+let{name, age, skills} = user;
+console.log(name);
+console.log(age);
+console.log(skills)
+
+
+// Your next challenge
+// Try extracting the first and second skills directly while destructuring the object.
+let user1 = {
+    name1: "Vinita",
+    age: 22,
+    skills1: ["JavaScript", "Python", "SQL"]
+};
+let{name1, skills1:[firstSkill, secondSkill]} = user1
+console.log(name1);
+console.log(firstSkill);
+console.log(secondSkill);
+// Expected output:
+// Vinita
+// JavaScript
+// Python
+// Your task: Use combined object and array destructuring in a single declaration.
+
+
+
+// Next challenge: Nested destructuring with default values
+// Let's combine the concepts you've learned.
+let student = {
+    name2: "Vinita",
+    marks: {
+        javascript: 85,
+        python: undefined
+    }
+};
+let{name2, marks:{javascript:jsMarks, pythonMarks=70}} = student
+console.log(name2);
+console.log(jsMarks);
+console.log(pythonMarks);
+
+// Expected output:
+// Vinita
+// 85
+// 70
+// Your task: Use nested object destructuring, property renaming, and a default value in a single declaration.
+
+
+// Knowledge check
+// Before completing Day 15, let's test your understanding with three questions.
+// Q1. What is the difference between array and object destructuring?
+// array uses [] for destructuring and objects uses {} for destrucuturing . 
+
+
+// Q2. What is the output?
+// let data = {
+//     name: "Amit",
+//     scores: [80, 90, 100]
+// };
+// let {
+//     name: studentName,
+//     scores: [first, , third]
+// } = data;
+// console.log(studentName);
+// console.log(first);
+// console.log(third);
+// Output :
+// Amit 
+// 80
+// 100
+
+// Q3. What is the difference between rest and spread operators (...)?
+//  ... in destructuring collects remaining elements (rest).
+//  ... in an array literal can expand elements (spread).
+
+
+
+
+
+
+// Final workbook task
+// Concept revision completed
+// Now let's work on the workbook's coding task: Refactor older JavaScript code using modern syntax. The expected outcome is to use modern syntax appropriately. JAVA SCRIPT PLAN.xlsx
+
+// Your final challenge
+// Refactor this code using:
+// - const where reassignment isn't needed.
+// - Object destructuring.
+// - Array destructuring.
+// - Template literals.
+// Original code:
+const employee = {
+    name: "Vinita",
+    age: 22,
+    department: "IT",
+    skills: ["JavaScript", "Python", "SQL"]
+};
+
+const {
+    name: employeeName,
+    age: employeeAge,
+    department: employeeDepartment,
+    skills: [firstSkill1, secondSkill1]
+} = employee;
+
+console.log(`Employee Name: ${employeeName}`);
+console.log(`Employee Age: ${employeeAge}`);
+console.log(`Department: ${employeeDepartment}`);
+console.log(`Skills: ${firstSkill1}, ${secondSkill1}`);
+// Your expected output
+// Employee Name: Vinita
+// Employee Age: 22
+// Department: IT
+// Skills: JavaScript, Python
+
+
+// Your task: Rewrite the entire code using modern JavaScript syntax.
+
+// Take your time. I'll review your code line by line, just like we've been doing throughout our lessons.
