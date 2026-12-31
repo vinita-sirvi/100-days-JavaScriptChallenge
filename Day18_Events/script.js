@@ -46,4 +46,29 @@ form.addEventListener("submit", function(event) {
     message.classList.remove("error");
     message.classList.add("success");
 
+
 });
+
+// username.addEventListener("input", function() {
+//     message.textContent = "";
+//     message.classList.remove("error", "success");
+// });
+
+// email.addEventListener("input", function() {
+//     message.textContent = "";
+//     message.classList.remove("error", "success");
+// });
+
+// password.addEventListener("input", function() {
+//     message.textContent = "";
+//     message.classList.remove("error", "success");
+// });
+
+function clearMessage() {
+    message.textContent = "";
+    message.classList.remove("error", "success");
+}
+
+username.addEventListener("input", clearMessage);
+email.addEventListener("input", clearMessage);
+password.addEventListener("input", clearMessage);
